@@ -4,4 +4,4 @@ The structure of the chassis has been designed tubular, has been used to build a
 
 The body is made with carbon fiber and epoxy resin attached to the chassis by removable joints
 
-![](https://github.com/carlobre/MuddyCar/raw/master/Images/Chassis10.jpg)
+![](https://github.com/carlobre/MuddyCar/raw/master/Images/chassis/Chassis10.jpg)
