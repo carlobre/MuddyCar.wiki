@@ -1,6 +1,6 @@
 
 ![](https://github.com/carlobre/MuddyCar/blob/master/Images/chassis/Chassis10.JPG)
-# STRUCTURE AND BODY
+# STRUCTURE
 
 The structure of the chassis has been designed tubular, has been used to build a tube with 6061 T6 aluminum alloy aeronautical quality, for its excellent qualities in terms of lightness and strength.
 
