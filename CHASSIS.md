@@ -13,5 +13,5 @@ The body is made with carbon fiber and epoxy resin attached to the chassis by re
 | [Album de fotos en Google](https://photos.app.goo.gl/m6HHdnAwPXzAuJsn1)            |         |
 |------------|----------|
 
-|[[<img src="https://github.com/carlobre/MuddyCar/blob/master/Images/chassis/Chassis1.JPG" width="200px" />]] | ![](https://github.com/carlobre/MuddyCar/blob/master/Images/chassis/Chassis1.JPG)|width=300px | 
+|<img src="https://github.com/carlobre/MuddyCar/blob/master/Images/chassis/Chassis0.jpg" width="200px" /> | ![](https://github.com/carlobre/MuddyCar/blob/master/Images/chassis/Chassis1.JPG) width=300px | 
 | [[|width=300px]]     | [[|width=300px]] | 
