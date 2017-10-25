@@ -1,8 +1,6 @@
 # VEHÍCULO DE ALTA EFICIENCIA ENERGÉTICA
 
-![](https://github.com/carlobre/IceZumBox/raw/master/Imagenes/IceZumBox0.jpg)
-
-## Introduction
+## INTRODUCTION
 In the I.E.S. Meléndez Valdés, we are always concerned about the improvement in the quality of our students' education, in all its stages, from compulsory secondary education to high school and vocational training.
 
 In the field of Vocational Training, we are aware of the importance of this training, since the Companies require Technicians with a good preparation, for their incorporation into the world of work.
@@ -13,22 +11,22 @@ There is a growing concern about the use of high-efficiency vehicles, which requ
 
 In our Formative Center we can not and should not be alien to these changes and we must instill in our students this "spirit for research and innovation".
 
-## Componets of the Vehicle
+## COMPONETS OF THE VEHICLE
 
-Caja para la tarjeta con FPGA [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Esta caja esta diseñada con el único fin de salvaguardar nuestra tarjeta cuando la llevamos en el bolso junto con otros elementos.
-La placa se encaja dentro de la caja y tiene una tapa con cierre magnético.
+The vehicle we are manufacturing, is an experimental single-seater vehicle whit electric propulsion and high energy efficiency, which consists of the following parts:
 
- ## Montaje
-
-Los pasos para tener el soporte son los siguientes:
+* **CHASSIS**
+* **BODYWORK**
+* **PROPULSION**
+* **DIRECTION SYSTEM**
+* **SUSPENSION AND DAMPING**
+* **BRAKES**
+* **WHEEL**
+* **POWER SUPPLY**
+* **ENGINE CONTROL**
+* **TELEMETRY**
 
 ### Paso 1: Imprimir el soporte en 3D
-
-
-
-Elegimos el fichero .STL desde la sección de descarga y lo llevamos a nuestra impresora.
-
-La caja que veis en las imágenes se ha impreso con los siguientes **parámetros**:
 
 * **Material**: ABS Blanco y Rojo
 * **Impresora**: Prusa i3
