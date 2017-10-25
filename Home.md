@@ -1,10 +1,10 @@
 ***
 ***
-# MUDDY <center>
-#### `HIGH ENERGY EFFICIENCY VEHICLE`
+# MUDDY 
+#### HIGH ENERGY EFFICIENCY VEHICLE
 ***
 ***
-
+![](https://github.com/carlobre/MuddyCar/raw/master/Images/Generales/general6.jpg)
 
 ## INTRODUCTION
 In the I.E.S. Meléndez Valdés, we are always concerned about the improvement in the quality of our students' education, in all its stages, from compulsory secondary education to high school and vocational training.
@@ -21,8 +21,8 @@ In our Formative Center we can not and should not be alien to these changes and 
 
 The vehicle we are manufacturing, is an experimental single-seater vehicle whit electric propulsion and high energy efficiency, which consists of the following parts:
 
-* **[Chassis](https://github.com/carlobre/MuddyCar/wiki/CHASSIS)**
-* **BODYWORK**
+* **[CHASSIS](https://github.com/carlobre/MuddyCar/wiki/CHASSIS)**
+* **[BODYWORK](https://github.com/carlobre/MuddyCar/wiki/BODYWORK)**
 * **PROPULSION**
 * **DIRECTION SYSTEM**
 * **SUSPENSION AND DAMPING**
