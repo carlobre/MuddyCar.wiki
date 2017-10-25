@@ -1,5 +1,5 @@
 
-![](https://github.com/carlobre/MuddyCar/blob/master/Images/propulsion/propulsion4.jpg)
+![](https://github.com/carlobre/MuddyCar/blob/master/Images/Propulsion/propulsion2.JPG)
 # MOTOR
 
 In order to minimize transmission losses, a 1000 watt electric motor, powered at 48 volts per battery, is coupled directly to the rear wheel axle.
@@ -7,7 +7,7 @@ To avoid the use of differential mechanism the propulsion is made to a single re
 
 ## Fotos
 
-| [Album de fotos en Google](https://photos.app.goo.gl/m6HHdnAwPXzAuJsn1)        |             |
+| [Album de fotos en Google](https://photos.app.goo.gl/QZ73WG8VfzONDUHZ2)        |             |
 |------------|----------|
-|[[https://github.com/carlobre/MuddyCar/blob/master/Images/propulsion/propulsion1.jpg]] | [[https://github.com/carlobre/MuddyCar/blob/master/Images/propulsion/propulsion2.jpg]]  | 
-|[[https://github.com/carlobre/MuddyCar/blob/master/Images/propulsion/propulsion3.jpg]] | [[https://github.com/carlobre/MuddyCar/blob/master/Images/propulsion/propulsion4.jpg]]  | 
+|[[https://github.com/carlobre/MuddyCar/blob/master/Images/Propulsion/propulsion1.JPG]] | [[https://github.com/carlobre/MuddyCar/blob/master/Images/Propulsion/propulsion2.JPG]]  | 
+|[[https://github.com/carlobre/MuddyCar/blob/master/Images/Propulsion/propulsion3.jpg]] | [[https://github.com/carlobre/MuddyCar/blob/master/Images/Propulsion/propulsion4.jpg]]  | 
