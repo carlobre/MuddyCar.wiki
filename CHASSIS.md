@@ -8,13 +8,12 @@ The structure of the chassis has been designed tubular, has been used to build a
 
 
 
-## Fotos
+## Photos
 
-| [Album de fotos en Google](https://photos.app.goo.gl/m6HHdnAwPXzAuJsn1)        |             |
+| [Photo album on Google](https://photos.app.goo.gl/m6HHdnAwPXzAuJsn1)        |             |
 |------------|----------|
 |[[https://github.com/carlobre/MuddyCar/raw/master/Images/chassis/Chassis2.JPG]] | [[https://github.com/carlobre/MuddyCar/raw/master/Images/chassis/Chassis1.JPG]]  | 
 |[[https://github.com/carlobre/MuddyCar/raw/master/Images/chassis/Chassis3.JPG]] | [[https://github.com/carlobre/MuddyCar/raw/master/Images/chassis/Chassis4.JPG]]  | 
 |[[https://github.com/carlobre/MuddyCar/raw/master/Images/chassis/Chassis5.JPG]] | [[https://github.com/carlobre/MuddyCar/raw/master/Images/chassis/Chassis6.JPG]]  | 
 |[[https://github.com/carlobre/MuddyCar/raw/master/Images/chassis/Chassis7.JPG]] | [[https://github.com/carlobre/MuddyCar/raw/master/Images/chassis/Chassis8.JPG]]  | 
 |[[https://github.com/carlobre/MuddyCar/raw/master/Images/chassis/Chassis13.jpg]]| [[https://github.com/carlobre/MuddyCar/raw/master/Images/chassis/Chassis14.jpg]] | 
-
