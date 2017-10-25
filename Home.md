@@ -33,6 +33,11 @@ The vehicle we are manufacturing, is an experimental single-seater vehicle whit 
 * **TELEMETRY**
 
 
-### Autor
+
+
+
+### Author
 [Juan Carlos Obregón](https://github.com/carlobre) (Carlobre)
+
+`The MuddyLand Team Teacher` 
 ***
