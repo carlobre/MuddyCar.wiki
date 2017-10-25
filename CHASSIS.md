@@ -8,3 +8,9 @@ The body is made with carbon fiber and epoxy resin attached to the chassis by re
 
 
 
+## Fotos
+
+| [Album de fotos en Google](https://photos.app.goo.gl/m6HHdnAwPXzAuJsn1   |           |
+|------------|----------|
+| [[|width=300px]]     | [[|width=300px]] | 
+| [[|width=300px]]     | [[|width=300px]] | 
