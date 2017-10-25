@@ -15,7 +15,7 @@ In our Formative Center we can not and should not be alien to these changes and 
 
 The vehicle we are manufacturing, is an experimental single-seater vehicle whit electric propulsion and high energy efficiency, which consists of the following parts:
 
-* **CHASSIS**
+* **[Chassis](https://github.com/carlobre/MuddyCar/wiki/CHASSIS)**
 * **BODYWORK**
 * **PROPULSION**
 * **DIRECTION SYSTEM**
