@@ -13,5 +13,4 @@ The body is made with carbon fiber and epoxy resin attached to the chassis by re
 | [Album de fotos en Google](https://photos.app.goo.gl/m6HHdnAwPXzAuJsn1)            |         |
 |------------|----------|
 | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-10.png|width=300px]]     | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-11.png]] | 
-|<img src="https://github.com/carlobre/MuddyCar/blob/master/Images/chassis/Chassis2.jpg" width="200px" /> | <img src="https://github.com/carlobre/MuddyCar/blob/master/Images/chassis/Chassis1.jpg" width="200px" /> | 
-| [[|width=300px]]     | [[|width=300px]] | 
+|<img src="https://github.com/carlobre/MuddyCar/blob/master/Images/chassis/Chassis2.JPG" width="200px" /> | <img src="https://github.com/carlobre/MuddyCar/blob/master/Images/chassis/Chassis1.JPG" width="200px" /> | 
