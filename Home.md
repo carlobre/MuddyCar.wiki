@@ -4,7 +4,7 @@
 #### HIGH ENERGY EFFICIENCY VEHICLE
 ***
 ***
-![](https://github.com/carlobre/MuddyCar/raw/master/Images/Generales/general6.jpg)
+![](https://github.com/carlobre/MuddyCar/raw/master/Images/Generales/Muddy.jpg)
 
 ## INTRODUCTION
 In the I.E.S. Meléndez Valdés, we are always concerned about the improvement in the quality of our students' education, in all its stages, from compulsory secondary education to high school and vocational training.
