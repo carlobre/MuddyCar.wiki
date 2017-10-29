@@ -24,7 +24,7 @@ The vehicle we are manufacturing, is an experimental single-seater vehicle whit 
 * **[CHASSIS](https://github.com/carlobre/MuddyCar/wiki/CHASSIS)**
 * **[BODYWORK](https://github.com/carlobre/MuddyCar/wiki/BODYWORK)**
 * **[PROPULSION](https://github.com/carlobre/MuddyCar/wiki/PROPULSION)**
-* **[DIRECTION SYSTEM](https://github.com/carlobre/MuddyCar/wiki/DIRECTION SYSTEM)**
+* **[DIRECTION SYSTEM](https://github.com/carlobre/MuddyCar/wiki/DIRECTION-SYSTEM)**
 * **BRAKES**
 * **WHEEL**
 * **POWER SUPPLY**
